@@ -1,0 +1,96 @@
+﻿@model IEnumerable<Student>
+
+@{
+    Layout = "~/Views/Shared/MyLayout.cshtml";
+}
+
+<a href="/Admin/Student/Add" class="btn btn-primary">Create Student</a>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Ảnh</th>
+            <th>Mã</th>
+            <th>Họ tên</th>
+            <th>Ngày sinh</th>
+            <th>Ngành</th>
+            <th>Giới tính</th>
+            <th>Hệ ĐT</th>
+            <th>Địa chỉ</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var s in Model)
+        {
+            <tr>
+                <td>
+                    @if (!string.IsNullOrEmpty(s.Photo))
+                    {
+                        <img src="@s.Photo" alt="Ảnh" width="60" height="60" style="object-fit:cover;border-radius:50%;" />
+                    }
+                    else
+                    {
+                        <span>Không có</span>
+                    }
+                </td>
+                <td>@s.Id</td>
+                <td>@s.Name</td>
+                <td>@s.DateOfBirth.ToShortDateString()</td>
+                <td>
+                    @{
+                        string str = s.Branch switch
+                        {
+                            Branch.IT => "CNTT",
+                            Branch.BE => "Kinh tế",
+                            Branch.CE => "Công trình",
+                            Branch.EE => "Điện - Điện tử",
+                            _ => ""
+                        };
+                    }
+                    @str
+                </td>
+                <td>@(s.Gender == Gender.Male ? "Nam" : "Nữ")</td>
+                <td>@(s.IsRegular ? "Chính quy" : "Phi chính quy")</td>
+                <td>@s.Address</td>
+                <td>@s.Email</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Tô màu xen kẽ cho các hàng
+            const rows = document.querySelectorAll("table tbody tr");
+            rows.forEach((row, index) => {
+                if (index % 2 === 0) row.style.backgroundColor = "#f9f9f9";
+            });
+
+            // Hiệu ứng hover
+            rows.forEach(row => {
+                row.addEventListener("mouseenter", () => row.style.backgroundColor = "#e6f7ff");
+                row.addEventListener("mouseleave", (e) => {
+                    e.target.style.backgroundColor = (Array.from(rows).indexOf(e.target) % 2 === 0) ? "#f9f9f9" : "white";
+                });
+            });
+
+            // Tooltip cho ảnh sinh viên
+            const imgs = document.querySelectorAll("table img");
+            imgs.forEach(img => {
+                img.title = "Ảnh sinh viên";
+            });
+
+            // Nếu có nút xóa trong tương lai thì confirm xóa
+            const deleteBtns = document.querySelectorAll(".btn-delete");
+            deleteBtns.forEach(btn => {
+                btn.addEventListener("click", function (e) {
+                    if (!confirm("Bạn có chắc muốn xóa sinh viên này không?")) {
+                        e.preventDefault();
+                    }
+                });
+            });
+        });
+    </script>
+}
+
