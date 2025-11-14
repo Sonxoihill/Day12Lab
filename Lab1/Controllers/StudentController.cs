@@ -16,7 +16,7 @@ namespace Lab1.Controllers
         {
             _env = env;
 
-            if (listStudents.Count == 0) // chỉ khởi tạo 1 lần
+            if (listStudents.Count == 0) 
             {
                 listStudents = new List<Student>()
         {
@@ -65,6 +65,20 @@ namespace Lab1.Controllers
         [Route("Add")]
         public IActionResult Create(Student s, IFormFile photo)
         {
+            if (!ModelState.IsValid)
+            {
+                ViewBag.AllGenders = Enum.GetValues(typeof(Gender)).Cast<Gender>().ToList();
+                ViewBag.AllBranches = new List<SelectListItem>()
+        {
+            new SelectListItem() { Text = "IT", Value = "1" },
+            new SelectListItem() { Text = "BE", Value = "2" },
+            new SelectListItem() { Text = "CE", Value = "3" },
+            new SelectListItem() { Text = "EE", Value = "4" }
+        };
+
+                return View(s);   
+            }
+
             if (photo != null && photo.Length > 0)
             {
                 string uploadsFolder = Path.Combine(_env.WebRootPath, "images");
@@ -81,9 +95,11 @@ namespace Lab1.Controllers
 
                 s.Photo = "/images/" + uniqueFileName;
             }
+
             s.Id = listStudents.Last<Student>().Id + 1;
             listStudents.Add(s);
-            return View("Index",listStudents );
+
+            return RedirectToAction("Index");
         }
     }
 }

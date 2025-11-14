@@ -7,8 +7,13 @@ wwwroot\css\site.css
 wwwroot\css\styles.css
 wwwroot\favicon.ico
 wwwroot\images\0e587b3d-dc29-4a2e-b66c-2fc408480adc_spaceship5.png
+wwwroot\images\16cb389d-1ee5-4ccd-98b9-68107285faaf_spaceship4.png
+wwwroot\images\210cf413-1df7-4402-acca-9cf204243b85_caphecaramel.jpg
 wwwroot\images\2673dc05-f0f3-48f9-a71d-535bc6364f90_spaceship7.png
+wwwroot\images\43d1731e-beb9-461f-b21e-79d2fea5ee66_caphecaramel.jpg
+wwwroot\images\4464e442-29d0-4f98-8685-7bbe6e6823dd_caphecaramel.jpg
 wwwroot\images\47138a75-a473-426b-9d85-d38e3ebbe5fe_spaceship7.png
+wwwroot\images\725066d1-028b-49d5-85e8-a1be05afa89e_caphecaramel.jpg
 wwwroot\images\810e9906-ee50-48db-8774-97e0f8a9ee4d_spaceship5.png
 wwwroot\images\e7c0e6d1-91db-4a70-b29a-aa8e6958954f_spaceship4.png
 wwwroot\images\f87d1ea1-83be-482c-a7c6-7ea3a7dcad01_spaceship5.png

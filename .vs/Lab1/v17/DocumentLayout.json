@@ -3,18 +3,6 @@
   "WorkspaceRootPath": "D:\\VSCSharp\\Lab1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\shared\\mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\shared\\_topnavpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\_topnavpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\shared\\components\\leftmenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\components\\leftmenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\viewcomponents\\leftmenuviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\viewcomponents\\leftmenuviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -23,8 +11,32 @@
       "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\shared\\mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\shared\\_topnavpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\_topnavpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\shared\\_footerpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -35,24 +47,12 @@
       "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\_sidenavpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\shared\\_scriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\_scriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\views\\shared\\_headpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\views\\shared\\_headpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|solutionrelative:lab1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BBD52D0E-6D69-4E18-A96F-C8F4480BA90C}|Lab1\\Lab1.csproj|d:\\vscsharp\\lab1\\lab1\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -70,37 +70,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 400,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\Components\\LeftMenu\\Default.cshtml",
-              "RelativeDocumentMoniker": "Lab1\\Views\\Shared\\Components\\LeftMenu\\Default.cshtml",
-              "ToolTip": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\Components\\LeftMenu\\Default.cshtml",
-              "RelativeToolTip": "Lab1\\Views\\Shared\\Components\\LeftMenu\\Default.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Lab1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Lab1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-07T13:21:00.719Z",
+              "WhenOpened": "2025-11-14T03:50:10.549Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "LeftMenuViewComponent.cs",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\ViewComponents\\LeftMenuViewComponent.cs",
               "RelativeDocumentMoniker": "Lab1\\ViewComponents\\LeftMenuViewComponent.cs",
               "ToolTip": "D:\\VSCSharp\\Lab1\\Lab1\\ViewComponents\\LeftMenuViewComponent.cs",
               "RelativeToolTip": "Lab1\\ViewComponents\\LeftMenuViewComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-07T13:15:32.914Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "MenuItem.cs",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Models\\MenuItem.cs",
               "RelativeDocumentMoniker": "Lab1\\Models\\MenuItem.cs",
@@ -113,7 +113,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "_ScriptsPartial.cshtml",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\_ScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "Lab1\\Views\\Shared\\_ScriptsPartial.cshtml",
@@ -121,12 +121,11 @@
               "RelativeToolTip": "Lab1\\Views\\Shared\\_ScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-07T11:37:09.847Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T11:37:09.847Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "_FooterPartial.cshtml",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\_FooterPartial.cshtml",
               "RelativeDocumentMoniker": "Lab1\\Views\\Shared\\_FooterPartial.cshtml",
@@ -134,12 +133,11 @@
               "RelativeToolTip": "Lab1\\Views\\Shared\\_FooterPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-07T11:36:27.33Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T11:36:27.33Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "_SideNavPartial.cshtml",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\_SideNavPartial.cshtml",
               "RelativeDocumentMoniker": "Lab1\\Views\\Shared\\_SideNavPartial.cshtml",
@@ -147,12 +145,11 @@
               "RelativeToolTip": "Lab1\\Views\\Shared\\_SideNavPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-07T11:35:55.692Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T11:35:55.692Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "_TopNavPartial.cshtml",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\_TopNavPartial.cshtml",
               "RelativeDocumentMoniker": "Lab1\\Views\\Shared\\_TopNavPartial.cshtml",
@@ -160,12 +157,11 @@
               "RelativeToolTip": "Lab1\\Views\\Shared\\_TopNavPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-07T11:34:59.336Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T11:34:59.336Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "_HeadPartial.cshtml",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\_HeadPartial.cshtml",
               "RelativeDocumentMoniker": "Lab1\\Views\\Shared\\_HeadPartial.cshtml",
@@ -173,73 +169,69 @@
               "RelativeToolTip": "Lab1\\Views\\Shared\\_HeadPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-07T11:33:36.636Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T11:33:36.636Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "MyLayout.cshtml",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\MyLayout.cshtml",
               "RelativeDocumentMoniker": "Lab1\\Views\\Shared\\MyLayout.cshtml",
               "ToolTip": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Shared\\MyLayout.cshtml",
               "RelativeToolTip": "Lab1\\Views\\Shared\\MyLayout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-07T03:50:41.689Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 5,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Student\\Create.cshtml",
               "RelativeDocumentMoniker": "Lab1\\Views\\Student\\Create.cshtml",
               "ToolTip": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Student\\Create.cshtml",
               "RelativeToolTip": "Lab1\\Views\\Student\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEUAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-07T03:15:12.971Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T03:15:12.971Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Student\\Index.cshtml",
               "RelativeDocumentMoniker": "Lab1\\Views\\Student\\Index.cshtml",
               "ToolTip": "D:\\VSCSharp\\Lab1\\Lab1\\Views\\Student\\Index.cshtml",
               "RelativeToolTip": "Lab1\\Views\\Student\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAACoAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-07T02:54:54.336Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "StudentController.cs",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Controllers\\StudentController.cs",
               "RelativeDocumentMoniker": "Lab1\\Controllers\\StudentController.cs",
               "ToolTip": "D:\\VSCSharp\\Lab1\\Lab1\\Controllers\\StudentController.cs",
               "RelativeToolTip": "Lab1\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwF4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T02:50:16.814Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T02:50:16.814Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 7,
               "Title": "Student.cs",
               "DocumentMoniker": "D:\\VSCSharp\\Lab1\\Lab1\\Models\\Student.cs",
               "RelativeDocumentMoniker": "Lab1\\Models\\Student.cs",
               "ToolTip": "D:\\VSCSharp\\Lab1\\Lab1\\Models\\Student.cs",
               "RelativeToolTip": "Lab1\\Models\\Student.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvyYAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T02:46:25.677Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T02:46:25.677Z"
             },
             {
               "$type": "Document",
@@ -251,8 +243,7 @@
               "RelativeToolTip": "Lab1\\Models\\Branch.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T02:45:24.579Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T02:45:24.579Z"
             },
             {
               "$type": "Document",
@@ -264,8 +255,7 @@
               "RelativeToolTip": "Lab1\\Models\\Gender.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T02:44:37.918Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-07T02:44:37.918Z"
             }
           ]
         },
